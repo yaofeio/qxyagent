@@ -1,0 +1,85 @@
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+pip-log.txt
+
+# ===== 虚拟环境 =====
+venv/
+env/
+.venv/
+
+# ===== 数据库 & 运行时文件 =====
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/*.db-journal
+data/*.sqlite
+
+# 本地自定义技能 & 记忆（运行时私有状态）
+data/custom_skills.json
+data/agent_memory.json
+
+# ===== 训练模型（云端用 Dockerfile 自带，不提交） =====
+models/
+
+# ===== 大数据集（不提交） =====
+data/raw/
+data/processed/
+data/白藏羊图片/
+data/uploads/
+data/*.npy
+data/*.npz
+data/*.h5
+data/*.onnx
+
+# YOLO 数据集 & 缓存
+data/yolo*/
+*.cache
+
+# ===== Flask / 日志 =====
+*.log
+logs/
+log/
+
+# ===== IDE =====
+.idea/
+.vscode/
+.DS_Store
+.trae/
+.trae-cn/
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
+*~
+
+# ===== 训练/评估脚本（不提交） =====
+train*.py
+retrain*.py
+evaluate*.py
+visualize*.py
+expand*.py
+experiments.py
+merge_real_data.py
+export*.py
+
+# ===== 本地截图/预览 =====
+*.png
+*.jpg
+auto*.png
+cur_*.png
+fix*.png
+preview*.png
+seg*.png
+yangqun.jpg
+
+# ===== 部署临时产物 =====
+trae-deploy-*/
+
+# ===== 其他 =====
+*.docx
+*.xlsx
+data/成年羊档案卡.docx

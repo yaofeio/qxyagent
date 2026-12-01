@@ -1,0 +1,15 @@
+# 祁小羊 · 智能体 —— 云端部署依赖（不带 TensorFlow，节省内存）
+# 注：完整本地开发请用 requirements.txt（含 tensorflow>=2.10）
+numpy>=1.23,<2.0
+pandas>=1.5
+scikit-learn>=1.2
+scipy>=1.9
+Pillow>=9.0
+opencv-python-headless>=4.8,<4.12
+requests>=2.28
+flask>=3.0
+flask-cors>=4.0
+qrcode>=7.4,<9
+scikit-image>=0.19
+# 生产 WSGI 服务器（替代 Flask 内置开发服务器）
+gunicorn>=21.2

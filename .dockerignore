@@ -1,0 +1,40 @@
+# Docker 构建忽略项 —— 减小镜像体积
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.git/
+.trae/
+.idea/
+.vscode/
+
+# 训练/评估脚本（云端不需要）
+train*.py
+retrain*.py
+evaluate*.py
+visualize*.py
+expand*.py
+experiments.py
+merge_real_data.py
+
+# 大数据集（云端只需要 38MB 模型）
+data/raw/
+data/processed/
+data/*.db*
+data/yolo*/
+data/uplads/
+data/白藏羊图片/
+data/成年羊档案卡.docx
+
+# 模型训练产物和大模型（云端不需要）
+# models/breeding*.keras 等由 src/agent.py 条件加载，云端降级关闭
+models/
+
+# 本地预览/截图文件
+*.png
+*.jpg
+!static/bg/*.jpg
+auto45.png
+auto72.png
+cur_hero.png

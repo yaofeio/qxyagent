@@ -1,0 +1,23 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/npm/@zeabur/schema/service.schema.json",
+  "services": [
+    {
+      "name": "qxy-agent",
+      "deploy": {
+        "type": "docker",
+        "dockerfile": "./Dockerfile",
+        "context": "."
+      },
+      "listen": {
+        "type": "http",
+        "port": 8000
+      },
+      "env": [
+        {
+          "key": "QXY_PRODUCTION",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}
